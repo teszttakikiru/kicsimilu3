@@ -1,0 +1,6 @@
+# Static files - serve directly with highest priority
+/sitemap.xml    /sitemap.xml    200!
+/robots.txt     /robots.txt     200!
+
+# SPA routing - catch all other requests
+/*    /index.html   200

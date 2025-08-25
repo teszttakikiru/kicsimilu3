@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <link rel="icon" type="image/png" href="/cutler 2.0 copy.png" />
+    
+    <!-- Performance optimizations -->
+    <link rel="dns-prefetch" href="//fonts.googleapis.com" />
+    <link rel="dns-prefetch" href="//fonts.gstatic.com" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    
+    <!-- Critical CSS preload -->
+    <link rel="preload" href="/assets/cutler-logo.png" as="image" fetchpriority="high" />
+    
+    <title>Cutler Gym Móvár</title>
+    <meta name="description" content="Modern 0-24 fitnesz terem Mosonmagyaróváron. Professzionális géppark, Sport Mate app, 3 szint." />
+    
+    <!-- Open Graph optimizations -->
+    <meta property="og:title" content="Modern 0-24 fitnesz terem Mosonmagyaróváron. Professzionális géppark, Sport Mate app, 3 szint." />
+    <meta property="og:description" content="Modern 0-24 fitnesz terem Mosonmagyaróváron. Professzionális géppark, Sport Mate app, 3 szint." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://cutlergym-mosonmagyarovar.hu" />
+    <meta property="og:image" content="https://cutlermovar.com/cutler%203.0.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:alt" content="Cutler Gym Mosonmagyaróvár" />
+    
+    <!-- Site name -->
+    <meta property="og:site_name" content="Cutler Gym Móvár" />
+    
+    <!-- Twitter Card meta tags -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Modern 0-24-es fitnesz terem Mosonmagyaróváron. Professzionális géppark, Sport Mate app, 3 szint." />
+    <meta name="twitter:description" content="Modern 0-24-es fitnesz terem Mosonmagyaróváron. Professzionális géppark, Sport Mate app, 3 szint." />
+    <meta name="twitter:image" content="https://cutlermovar.com/cutler%203.0.png" />
+    
+    <!-- Performance and SEO meta tags -->
+    <meta name="theme-color" content="#dc2626" />
+    <meta name="robots" content="index, follow" />
+    <meta name="googlebot" content="index, follow" />
+    
+    <!-- Font loading optimization -->
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
+    <noscript>
+      <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    </noscript>
+    
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-YE8BD6M1FK"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      
+      // Set default consent to denied
+      gtag('consent', 'default', {
+        analytics_storage: 'denied'
+      });
+      
+      gtag('config', 'G-YE8BD6M1FK', {
+        anonymize_ip: true,
+        cookie_flags: 'SameSite=None;Secure'
+      });
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    
+    <div style="width: 0; height: 0;" id="VG_OVERLAY_CONTAINER">
+        <!-- Here is where CONVOCORE renders the widget. -->
+        <!-- Set render to 'full-width' then adjust the width and height to 500px (for example) to render the chatbot itself without the popup. -->
+    </div>
+
+    <!-- Remove 'defer' if you want widget to load faster (Will affect website loading) -->
+    <script defer>
+        (function() {
+            window.VG_CONFIG = {
+                ID: "mdeawkurn803e3mr", // YOUR AGENT ID
+                region: 'eu', // YOUR ACCOUNT REGION 
+                render: 'bottom-left', // Widget position
+                disabled: true, // Start disabled by default
+                // modalMode: true, // Set this to 'true' to open the widget in modal mode
+                stylesheets: [
+                    "https://vg-bunny-cdn.b-cdn.net/vg_live_build/styles.css"
+                ],
+                // THIS IS SUPPOSED TO BE CHANGED OR REMOVED.
+                // user: {
+                //     name: 'John Doe', // User's name
+                //     email: 'johndoe@gmail.com', // User's email
+                //     phone: '+1234567890', // User's phone number
+                // }
+                // Optional user data -- end
+                // **
+                // userID: 'USER_ID', // If you want to use your own user_id
+                // autostart: true, // Whether to autostart the chatbot with the proactive message
+            }
+            
+            var VG_SCRIPT = document.createElement("script");
+            VG_SCRIPT.src = "https://vg-bunny-cdn.b-cdn.net/vg_live_build/vg_bundle.js";
+            VG_SCRIPT.defer = true; // Remove 'defer' if you want widget to load faster (Will affect website loading)
+            document.body.appendChild(VG_SCRIPT);
+        })()
+    </script>
+    
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
